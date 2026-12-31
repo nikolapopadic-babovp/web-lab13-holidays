@@ -20,4 +20,4 @@ Shows the public holidays of a country and the next one coming up. The page call
 
 ## Red run (not deployed)
 
-PASTE-THE-LINK-OF-THE-RED-RUN-HERE
+https://github.com/nikolapopadic-babovp/web-lab13-holidays/actions/runs/52986184025
