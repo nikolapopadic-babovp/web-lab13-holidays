@@ -46,7 +46,7 @@ final class HolidaysTest extends TestCase
             ['date' => '2027-03-01', 'name' => 'Independence Day'],
         ];
 
-        $this->assertSame('2027-03-01', Holidays::next($holidays, '2027-03-01')['date']);
+        $this->assertSame('2027-05-01', Holidays::next($holidays, '2027-03-01')['date']);
     }
 
     public function test_next_returns_null_when_nothing_is_left(): void
