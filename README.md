@@ -2,7 +2,7 @@
 
 # Public Holidays
 
-**Live link:** https://YOUR-APP.up.railway.app
+**Live link:** https://web-lab13-holidays-production-ea4400cb.up.railway.app
 
 Shows the public holidays of a country and the next one coming up. The page calls
 `api/holidays.php`, and the PHP backend calls the [Nager.Date API](https://date.nager.at).
